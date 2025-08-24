@@ -1,0 +1,73 @@
+
+## ✅ Most Important Git Commands (Core Set)
+
+### 🔹 Setup & Config
+
+* `git config --global user.name "Your Name"` → set username
+* `git config --global user.email "your@email.com"` → set email
+* `git config --list` → check settings
+
+---
+
+### 🔹 Starting a Repo
+
+* `git init` → create new repo in current folder
+* `git clone <repo-url>` → copy an existing repo
+
+---
+
+### 🔹 Tracking & Saving Changes
+
+* `git status` → see current changes
+* `git add file.txt` → stage a file
+* `git add .` → stage all changes
+* `git commit -m "message"` → save staged changes
+* `git log` → view commit history
+
+---
+
+### 🔹 Branching (super important in open source)
+
+* `git branch` → list branches
+* `git branch new-branch` → create branch
+* `git checkout new-branch` → switch branch
+* `git checkout -b new-branch` → create + switch
+* `git merge branch-name` → merge branch into current one
+
+---
+
+### 🔹 Working with Remote (GitHub)
+
+* `git remote -v` → see remote repos linked
+* `git remote add origin <url>` → connect to GitHub repo
+* `git push origin branch-name` → push changes online
+* `git pull origin branch-name` → get latest changes from GitHub
+* `git fetch` → get branch updates (without merging)
+
+---
+
+### 🔹 Fixing / Undoing (when things go wrong 😅)
+
+* `git reset file.txt` → unstage file
+* `git reset --hard commitID` → reset to old commit (dangerous ⚠️)
+* `git revert commitID` → undo commit safely
+* `git stash` → save changes temporarily
+* `git stash pop` → bring back stashed changes
+
+---
+
+## 📌 Categories (for learning easily)
+
+1. **Config** → `config`
+2. **Repo Management** → `init`, `clone`
+3. **Basic Workflow** → `status`, `add`, `commit`, `log`
+4. **Branching** → `branch`, `checkout`, `merge`
+5. **Remote (GitHub)** → `remote`, `push`, `pull`, `fetch`
+6. **Fix/Undo** → `reset`, `revert`, `stash`
+
+---
+
+⚡ Out of these, for 90% of GSoC work, you’ll mainly use:
+`clone`, `status`, `add`, `commit`, `push`, `pull`, `branch`, `checkout`, `merge`, `log`.
+
+---
