@@ -66,8 +66,3 @@
 6. **Fix/Undo** → `reset`, `revert`, `stash`
 
 ---
-
-⚡ Out of these, for 90% of GSoC work, you’ll mainly use:
-`clone`, `status`, `add`, `commit`, `push`, `pull`, `branch`, `checkout`, `merge`, `log`.
-
----
